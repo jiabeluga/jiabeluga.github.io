@@ -414,4 +414,18 @@ body {
     height: 8px;
     pointer-events: none;
     z-index: 9999;
+
+    /* 计数器 */
+    .visitor-count {
+    margin-top: 8px;
+    font-size: 12px;
+    opacity: 0.65;
+}
+
+.visitor-count img {
+    vertical-align: middle;
+    max-width: 100%;
+}
+
+    
 }
