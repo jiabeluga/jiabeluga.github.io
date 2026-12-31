@@ -311,6 +311,19 @@ body {
     z-index: 9999;
 }
 
+/* 计数器 */
+.visitor-count {
+    margin-top: 8px;
+    font-size: 12px;
+    opacity: 0.65;
+}
+
+.visitor-count img {
+    vertical-align: middle;
+    max-width: 100%;
+}
+
+
 @media (max-width: 480px) {
     .container {
         gap: 15px;
